@@ -1,5 +1,5 @@
 <a href="https://github.com/dhabaleshwar/cve-poc-engine">
-  <img src="assets/header.svg" width="100%" alt="Dhabaleshwar Das. Senior Security Consultant, Zero Day Researcher and Instructor. 300 CVEs. NCIIPC India Top 15. 250,000+ students taught.">
+  <img src="assets/header.svg" width="100%" alt="Dhabaleshwar Das. Security Consultant, Zero Day Researcher and Instructor. 300 CVEs. NCIIPC India Top 15. 250,000+ students taught.">
 </a>
 
 <br>
@@ -38,7 +38,7 @@ Every public exploit, proof of concept and write-up for a CVE, in one search.
 ### What I do
 
 <table>
-<tr><td><b>Break things, with permission</b></td><td>Senior Security Consultant at <a href="https://7defence.com/">7 Defence</a>.</td></tr>
+<tr><td><b>Break things, with permission</b></td><td>Security Consultant at <a href="https://payatu.ai/bandits/dhabaleshwar-das">Payatu</a>.</td></tr>
 <tr><td><b>Find what nobody has reported yet</b></td><td>Zero Day Researcher with 300 CVEs. NCIIPC India's Top 15.</td></tr>
 <tr><td><b>Teach it</b></td><td>Bestselling instructor with 250,000+ students.</td></tr>
 </table>
@@ -54,5 +54,5 @@ Every public exploit, proof of concept and write-up for a CVE, in one search.
 
 ### Find me
 
-[![7 Defence](https://img.shields.io/badge/7defence.com-18202A?style=for-the-badge)](https://7defence.com/)
+[![Payatu](https://img.shields.io/badge/Payatu-18202A?style=for-the-badge)](https://payatu.ai/bandits/dhabaleshwar-das)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-18202A?style=for-the-badge)](https://www.linkedin.com/in/dhabaleshwar-das)
