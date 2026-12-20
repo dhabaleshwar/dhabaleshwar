@@ -28,7 +28,7 @@ Every public exploit, proof of concept and write-up for a CVE, in one search.
 <td width="56%" valign="top">
 
 <a href="https://github.com/dhabaleshwar/cve-poc-engine">
-  <img src="https://raw.githubusercontent.com/dhabaleshwar/cve-poc-engine/main/docs/media/demo.gif" alt="CVE POC Engine searching CVE-2021-44228 and listing 828 results">
+  <img src="https://raw.githubusercontent.com/dhabaleshwar/cve-poc-engine/main/docs/media/demo.gif" alt="CVE POC Engine searching CVE-2026-109618 and listing 582 results">
 </a>
 
 </td>
