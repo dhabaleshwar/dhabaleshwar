@@ -37,15 +37,15 @@ Every public exploit, proof of concept and write-up for a CVE, in one search.
 
 ### What I do
 
-| | |
-|---|---|
-| **Break things, with permission** | Senior Security Consultant at [7 Defence](https://7defence.com/). |
-| **Find what nobody has reported yet** | Zero Day Researcher with 300 CVEs. NCIIPC India's Top 15. |
-| **Teach it** | Bestselling instructor with 250,000+ students. |
+<table>
+<tr><td><b>Break things, with permission</b></td><td>Senior Security Consultant at <a href="https://7defence.com/">7 Defence</a>.</td></tr>
+<tr><td><b>Find what nobody has reported yet</b></td><td>Zero Day Researcher with 300 CVEs. NCIIPC India's Top 15.</td></tr>
+<tr><td><b>Teach it</b></td><td>Bestselling instructor with 250,000+ students.</td></tr>
+</table>
 
 ### More of my work
 
-| Project | What it is | |
+| Project | What it is | Stars |
 |---|---|---|
 | [CEHPractical](https://github.com/dhabaleshwar/CEHPractical) | Notes and commands for the Certified Ethical Hacker practical exam. | ![Stars](https://img.shields.io/github/stars/dhabaleshwar/CEHPractical?style=flat-square&label=stars&color=FFB224&labelColor=18202A) |
 | [Open-Source-Vulnerabilities](https://github.com/dhabaleshwar/Open-Source-Vulnerabilities) | A list of exploits for open source programs. | ![Stars](https://img.shields.io/github/stars/dhabaleshwar/Open-Source-Vulnerabilities?style=flat-square&label=stars&color=FFB224&labelColor=18202A) |
