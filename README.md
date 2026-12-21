@@ -1,28 +1,26 @@
-<img src="assets/advisory.svg" width="100%" alt="Security advisory: Dhabaleshwar Das. An offensive security researcher has been observed breaking web, mobile, API and LLM systems. In every known case, he reported it first. Severity: critical. Credited with 300 CVEs. Recognised by NCIIPC India as a top 15 researcher, Q3 2023. Now at Payatu. Fix: none available.">
+<img src="assets/game.svg" width="100%" alt="An animated game. A blue system window opens and asks a new player to choose a class. A gloved hand picks Hacker. A hooded character then walks through four gates: Intelliroot, NCIIPC India, Deloitte and Payatu. It ends on the name Dhabaleshwar Das.">
 
-<img src="assets/timeline.svg" width="100%" alt="Disclosure timeline. Intelliroot, Security Analyst, April 2022 to July 2024. NCIIPC India, Security Researcher, July 2023 to August 2024. Deloitte, Senior Security Consultant, August 2024 to August 2025. Payatu, Security Consultant, August 2025 to now.">
-
-<img src="assets/findings.svg" width="100%" alt="Findings by severity, reported to NCIIPC India between July 2023 and August 2024. Critical 28, high 70, medium 44, low 23. About 165 acknowledged, in government websites across India.">
+<img src="assets/status.svg" width="100%" alt="Player status. Dhabaleshwar Das. Class: Hacker, level 5. Guild: Payatu, Security Consultant. Title: top 15 researcher, NCIIPC India. Record: 300 CVEs credited. Quest log: Payatu, active. Deloitte, cleared. NCIIPC India, side quest. Intelliroot, cleared. NCIIPC loot by severity: 28 critical, 70 high, 44 medium, 23 low.">
 
 <details>
-<summary>Read the panels above as text</summary>
+<summary>Read the story above as text</summary>
 
 <br>
 
 **Dhabaleshwar Das** is an offensive security researcher who tests web, mobile, API and LLM systems and reports what breaks. He is credited with 300 CVEs and was named a top 15 security researcher by NCIIPC India for Q3 2023.
 
-| When | Where | Role | Work |
-|---|---|---|---|
-| Aug 2025 to now | Payatu | Security Consultant | Mobile reverse engineering and LLM security research |
-| Aug 2024 to Aug 2025 | Deloitte | Senior Security Consultant | Web, network, mobile, thick client and LLM testing |
-| Jul 2023 to Aug 2024 | NCIIPC India | Security Researcher | 200+ flaws reported in government websites, about 165 acknowledged |
-| Apr 2022 to Jul 2024 | Intelliroot | Security Analyst | Web, mobile, network and API testing |
+| Stage | When | Where | Role | Work |
+|---|---|---|---|---|
+| Stage 3, active | Aug 2025 to now | Payatu | Security Consultant | Mobile reverse engineering and LLM security research |
+| Stage 2 | Aug 2024 to Aug 2025 | Deloitte | Senior Security Consultant | Web, network, mobile, thick client and LLM testing |
+| Side quest | Jul 2023 to Aug 2024 | NCIIPC India | Security Researcher | 200+ flaws reported in government websites, about 165 acknowledged |
+| Stage 1 | Apr 2022 to Jul 2024 | Intelliroot | Security Analyst | Web, mobile, network and API testing |
 
-Findings acknowledged by NCIIPC India, by severity: 28 critical, 70 high, 44 medium, 23 low.
+Flaws acknowledged by NCIIPC India, by severity: 28 critical, 70 high, 44 medium, 23 low.
 
 </details>
 
-## Proof of concept
+## Current build
 
 **[CVE POC Engine](https://github.com/dhabaleshwar/cve-poc-engine)** finds every public exploit, proof of concept and write-up for a CVE in one search. It checks 29 public sources, needs no API key, and only reads: it never runs exploit code.
 
@@ -32,7 +30,7 @@ Findings acknowledged by NCIIPC India, by severity: 28 critical, 70 high, 44 med
 
 **[Install it on Windows or Linux](https://github.com/dhabaleshwar/cve-poc-engine#install-and-run)**
 
-## References
+## Inventory
 
 | Repository | What it is |
 |---|---|
@@ -41,6 +39,6 @@ Findings acknowledged by NCIIPC India, by severity: 28 critical, 70 high, 44 med
 | [Security-Bookmarks](https://github.com/dhabaleshwar/Security-Bookmarks) | Security articles I have bookmarked |
 | [Threat-Modeling-For-Dummies](https://github.com/dhabaleshwar/Threat-Modeling-For-Dummies) | A beginner's guide to threat modeling |
 
-## Contact
+## Join the party
 
 [LinkedIn](https://www.linkedin.com/in/dhabaleshwar-das) and [Payatu](https://payatu.ai/bandits/dhabaleshwar-das).
