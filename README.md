@@ -1,58 +1,46 @@
-<a href="https://github.com/dhabaleshwar/cve-poc-engine">
-  <img src="assets/header.svg" width="100%" alt="Dhabaleshwar Das. Security Consultant, Zero Day Researcher and Instructor. 300 CVEs. NCIIPC India Top 15. 250,000+ students taught.">
-</a>
+<img src="assets/advisory.svg" width="100%" alt="Security advisory: Dhabaleshwar Das. An offensive security researcher has been observed breaking web, mobile, API and LLM systems. In every known case, he reported it first. Severity: critical. Credited with 300 CVEs. Recognised by NCIIPC India as a top 15 researcher, Q3 2023. Now at Payatu. Fix: none available.">
+
+<img src="assets/timeline.svg" width="100%" alt="Disclosure timeline. Intelliroot, Security Analyst, April 2022 to July 2024. NCIIPC India, Security Researcher, July 2023 to August 2024. Deloitte, Senior Security Consultant, August 2024 to August 2025. Payatu, Security Consultant, August 2025 to now.">
+
+<img src="assets/findings.svg" width="100%" alt="Findings by severity, reported to NCIIPC India between July 2023 and August 2024. Critical 28, high 70, medium 44, low 23. About 165 acknowledged, in government websites across India.">
+
+<details>
+<summary>Read the panels above as text</summary>
 
 <br>
 
-<table>
-<tr>
-<td width="44%" valign="top">
+**Dhabaleshwar Das** is an offensive security researcher who tests web, mobile, API and LLM systems and reports what breaks. He is credited with 300 CVEs and was named a top 15 security researcher by NCIIPC India for Q3 2023.
 
-### Now shipping
+| When | Where | Role | Work |
+|---|---|---|---|
+| Aug 2025 to now | Payatu | Security Consultant | Mobile reverse engineering and LLM security research |
+| Aug 2024 to Aug 2025 | Deloitte | Senior Security Consultant | Web, network, mobile, thick client and LLM testing |
+| Jul 2023 to Aug 2024 | NCIIPC India | Security Researcher | 200+ flaws reported in government websites, about 165 acknowledged |
+| Apr 2022 to Jul 2024 | Intelliroot | Security Analyst | Web, mobile, network and API testing |
 
-## [CVE POC Engine](https://github.com/dhabaleshwar/cve-poc-engine)
+Findings acknowledged by NCIIPC India, by severity: 28 critical, 70 high, 44 medium, 23 low.
 
-Every public exploit, proof of concept and write-up for a CVE, in one search.
+</details>
 
-- 29 public sources searched at once
-- No API key, no account, free
-- Shows where every result came from
-- Reads only. It never runs exploit code
+## Proof of concept
 
-[![Stars](https://img.shields.io/github/stars/dhabaleshwar/cve-poc-engine?style=flat-square&label=stars&color=FFB224&labelColor=18202A)](https://github.com/dhabaleshwar/cve-poc-engine/stargazers)
-[![Licence: MIT](https://img.shields.io/badge/licence-MIT-FFB224?style=flat-square&labelColor=18202A)](https://github.com/dhabaleshwar/cve-poc-engine/blob/main/LICENSE)
-
-**[Get it →](https://github.com/dhabaleshwar/cve-poc-engine#install-and-run)**
-
-</td>
-<td width="56%" valign="top">
+**[CVE POC Engine](https://github.com/dhabaleshwar/cve-poc-engine)** finds every public exploit, proof of concept and write-up for a CVE in one search. It checks 29 public sources, needs no API key, and only reads: it never runs exploit code.
 
 <a href="https://github.com/dhabaleshwar/cve-poc-engine">
-  <img src="https://raw.githubusercontent.com/dhabaleshwar/cve-poc-engine/main/docs/media/demo.gif" alt="CVE POC Engine searching CVE-2026-109618 and listing 582 results">
+  <img src="https://raw.githubusercontent.com/dhabaleshwar/cve-poc-engine/main/docs/media/demo.gif" width="100%" alt="CVE POC Engine searching CVE-2026-109618 and listing 582 results">
 </a>
 
-</td>
-</tr>
-</table>
+**[Install it on Windows or Linux](https://github.com/dhabaleshwar/cve-poc-engine#install-and-run)**
 
-### What I do
+## References
 
-<table>
-<tr><td><b>Break things, with permission</b></td><td>Security Consultant at <a href="https://payatu.ai/bandits/dhabaleshwar-das">Payatu</a>.</td></tr>
-<tr><td><b>Find what nobody has reported yet</b></td><td>Zero Day Researcher with 300 CVEs. NCIIPC India's Top 15.</td></tr>
-<tr><td><b>Teach it</b></td><td>Bestselling instructor with 250,000+ students.</td></tr>
-</table>
+| Repository | What it is |
+|---|---|
+| [CEHPractical](https://github.com/dhabaleshwar/CEHPractical) | Notes and commands for the Certified Ethical Hacker practical exam |
+| [Open-Source-Vulnerabilities](https://github.com/dhabaleshwar/Open-Source-Vulnerabilities) | Exploits for open source programs |
+| [Security-Bookmarks](https://github.com/dhabaleshwar/Security-Bookmarks) | Security articles I have bookmarked |
+| [Threat-Modeling-For-Dummies](https://github.com/dhabaleshwar/Threat-Modeling-For-Dummies) | A beginner's guide to threat modeling |
 
-### More of my work
+## Contact
 
-| Project | What it is | Stars |
-|---|---|---|
-| [CEHPractical](https://github.com/dhabaleshwar/CEHPractical) | Notes and commands for the Certified Ethical Hacker practical exam. | ![Stars](https://img.shields.io/github/stars/dhabaleshwar/CEHPractical?style=flat-square&label=stars&color=FFB224&labelColor=18202A) |
-| [Open-Source-Vulnerabilities](https://github.com/dhabaleshwar/Open-Source-Vulnerabilities) | A list of exploits for open source programs. | ![Stars](https://img.shields.io/github/stars/dhabaleshwar/Open-Source-Vulnerabilities?style=flat-square&label=stars&color=FFB224&labelColor=18202A) |
-| [Security-Bookmarks](https://github.com/dhabaleshwar/Security-Bookmarks) | Cyber security articles I have personally bookmarked. | ![Stars](https://img.shields.io/github/stars/dhabaleshwar/Security-Bookmarks?style=flat-square&label=stars&color=FFB224&labelColor=18202A) |
-| [Threat-Modeling-For-Dummies](https://github.com/dhabaleshwar/Threat-Modeling-For-Dummies) | A beginner's guide to threat modeling. | ![Stars](https://img.shields.io/github/stars/dhabaleshwar/Threat-Modeling-For-Dummies?style=flat-square&label=stars&color=FFB224&labelColor=18202A) |
-
-### Find me
-
-[![Payatu](https://img.shields.io/badge/Payatu-18202A?style=for-the-badge)](https://payatu.ai/bandits/dhabaleshwar-das)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-18202A?style=for-the-badge)](https://www.linkedin.com/in/dhabaleshwar-das)
+[LinkedIn](https://www.linkedin.com/in/dhabaleshwar-das) and [Payatu](https://payatu.ai/bandits/dhabaleshwar-das).
