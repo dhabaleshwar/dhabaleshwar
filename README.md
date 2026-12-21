@@ -1,4 +1,4 @@
-<img src="assets/film.svg" width="100%" alt="An animated story. Eyes open in the dark while a counter climbs to 300 CVEs credited. A system window asks a new player to choose a class and a gloved hand picks Hacker. A hooded figure, Dhabaleshwar Das, starts at level one and walks through four gates, earning a title at each: Security Analyst at Intelliroot, Top 15 Researcher at NCIIPC India, Senior Security Consultant at Deloitte, and Security Consultant at Payatu. All his titles activate at once, and he turns to face the next boss: the one check nobody tested.">
+<img src="assets/film.svg" width="100%" alt="An animated story. Eyes open in the dark while a counter climbs to 300 CVEs credited. A system window asks a new player to choose a class and a gloved hand picks Hacker. A hooded figure, Dhabaleshwar Das, starts at level one and walks through four gates, earning a title at each: Security Analyst at Intelliroot, Top 15 Researcher at NCIIPC India, Senior Security Consultant at Deloitte, and Security Consultant at Payatu. All his titles activate at once, and he turns to face the next boss: AI security. It ends on the title card: Dhabaleshwar Das, chapter 05, begins.">
 
 <img src="assets/status.svg" width="100%" alt="Status. Dhabaleshwar Das, level 5 hacker, Security Consultant at Payatu, 300 CVEs credited. Titles: Security Consultant at Payatu, Senior Security Consultant at Deloitte, Top 15 Researcher at NCIIPC India, Security Analyst at Intelliroot. NCIIPC side quest loot: 28 critical, 70 high, 44 medium and 23 low flaws.">
 
@@ -16,13 +16,6 @@
 **[Install it on Windows or Linux](https://github.com/dhabaleshwar/cve-poc-engine#install-and-run)**
 
 </details>
-
-<p>
-<a href="https://github.com/dhabaleshwar/CEHPractical"><img src="assets/item-ceh.svg" width="49.5%" alt="CEH Practical: notes and commands for the CEH practical exam"></a>
-<a href="https://github.com/dhabaleshwar/Open-Source-Vulnerabilities"><img src="assets/item-osv.svg" width="49.5%" alt="Open Source Vulnerabilities: exploits for open source programs"></a>
-<a href="https://github.com/dhabaleshwar/Security-Bookmarks"><img src="assets/item-bookmarks.svg" width="49.5%" alt="Security Bookmarks: security articles worth keeping"></a>
-<a href="https://github.com/dhabaleshwar/Threat-Modeling-For-Dummies"><img src="assets/item-threat.svg" width="49.5%" alt="Threat Modeling For Dummies: a beginner's guide to threat modeling"></a>
-</p>
 
 <p>
 <a href="https://www.linkedin.com/in/dhabaleshwar-das"><img src="assets/link-linkedin.svg" width="49.5%" alt="Connect on LinkedIn"></a>
