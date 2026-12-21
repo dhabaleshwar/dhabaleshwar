@@ -2,7 +2,9 @@
 
 <img src="assets/status.svg" width="100%" alt="Status. Dhabaleshwar Das, level 5 hacker, Security Consultant at Payatu, 300 CVEs credited. Titles: Security Consultant at Payatu, Senior Security Consultant at Deloitte, Top 15 Researcher at NCIIPC India, Security Analyst at Intelliroot. NCIIPC side quest loot: 28 critical, 70 high, 44 medium and 23 low flaws.">
 
-<a href="https://github.com/dhabaleshwar/cve-poc-engine"><img src="assets/skill.svg" width="100%" alt="Skill acquired: CVE POC Engine. It finds every public exploit, proof of concept and write-up for a CVE in one search. It reads and never runs exploit code. One real search for CVE-2026-109618: 29 sources, 582 results, 42 seconds, 0 API keys. Enter the repository."></a>
+<a href="https://github.com/dhabaleshwar/cve-poc-engine"><img src="assets/project.svg" width="100%" alt="CVE POC Engine: every public exploit for a CVE, and where it came from. One search across 29 public sources. A real search for CVE-2026-109618 found 582 results in 42 seconds with 0 API keys. Free and open source, for Windows and Linux. Click to open the repository on GitHub."></a>
+
+**[Open CVE POC Engine on GitHub](https://github.com/dhabaleshwar/cve-poc-engine)**, or **[install it on Windows or Linux](https://github.com/dhabaleshwar/cve-poc-engine#install-and-run)**.
 
 <details>
 <summary>Watch one real search, 22 seconds</summary>
@@ -12,8 +14,6 @@
 <a href="https://github.com/dhabaleshwar/cve-poc-engine">
   <img src="https://raw.githubusercontent.com/dhabaleshwar/cve-poc-engine/main/docs/media/demo.gif" width="100%" alt="CVE POC Engine searching CVE-2026-109618 and listing 582 results">
 </a>
-
-**[Install it on Windows or Linux](https://github.com/dhabaleshwar/cve-poc-engine#install-and-run)**
 
 </details>
 
